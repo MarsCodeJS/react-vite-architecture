@@ -1,0 +1,16 @@
+---
+description: Security baseline for frontend code and config
+globs:
+  - "src/**/*.{ts,tsx}"
+  - "*.{ts,tsx,js,json}"
+---
+
+# Security Rules
+
+- Never hardcode secrets, API keys, or credentials.
+- Treat all external input as untrusted.
+- Validate and sanitize user-controlled data at boundaries.
+- Do not log access tokens, refresh tokens, or sensitive payloads.
+- Keep auth token handling centralized in shared HTTP/auth layer.
+- Prefer least-privilege defaults for client-visible data.
+- Flag insecure patterns (eval, unsafe HTML rendering, broad CORS assumptions).

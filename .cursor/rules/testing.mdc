@@ -1,0 +1,18 @@
+---
+description: Testing and verification rules
+globs:
+  - "src/**/*.{ts,tsx}"
+  - "tests/**/*.{ts,tsx}"
+---
+
+# Testing Rules
+
+- Test behavior, not implementation details.
+- Add/adjust unit tests for changed business logic.
+- Add integration tests for HTTP/data contract changes.
+- Keep e2e tests for critical user flows only.
+- Minimum verification before completion:
+  - `npm run typecheck`
+  - `npm run test` (or project test script)
+  - `npm run test:e2e` for flow changes
+- Do not bypass failing tests; fix root cause.

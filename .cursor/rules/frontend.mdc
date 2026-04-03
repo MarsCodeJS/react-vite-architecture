@@ -1,0 +1,14 @@
+---
+description: Frontend best practices for React + Vite + TanStack stack
+globs:
+  - "src/**/*.{ts,tsx,css}"
+---
+
+# Frontend Rules
+
+- Use feature-first organization under `src/features/*`.
+- Server state uses TanStack Query; avoid duplicating server data in client state.
+- Client state (Zustand) is for UI state only (theme, modal, filter, tab).
+- Forms use React Hook Form + Zod validation at boundary.
+- Keep components presentational when possible; move behavior to hooks/use-cases.
+- Use alias `@/` for imports from `src` when available.

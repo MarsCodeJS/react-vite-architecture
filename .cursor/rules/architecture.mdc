@@ -1,0 +1,13 @@
+---
+description: Enforce architecture boundaries and import direction
+globs:
+  - "src/**/*.{ts,tsx}"
+---
+
+# Architecture Rules
+
+- Dependency direction is strict: `pages -> features -> entities -> shared`.
+- `features/*` must not import from other features directly.
+- `shared/*` must not import from `entities`, `features`, or `pages`.
+- Keep infrastructure concerns (HTTP, storage) out of UI components.
+- Keep route-level composition in `pages/*`, not in shared or entities.

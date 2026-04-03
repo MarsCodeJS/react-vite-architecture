@@ -1,0 +1,16 @@
+---
+description: Coding standards for readability and maintainability
+globs:
+  - "src/**/*.{ts,tsx}"
+  - "*.{ts,tsx}"
+---
+
+# Coding Standards
+
+- Use descriptive kebab-case filenames.
+- Keep files focused; split modules when responsibilities drift.
+- Prefer explicit types at boundaries (API input/output, shared contracts).
+- Avoid magic strings/numbers; extract meaningful constants when reused.
+- Avoid dead code, commented-out code, and speculative abstractions.
+- Handle errors at system boundaries (network, storage, user input).
+- Keep functions small and single-purpose where practical.
